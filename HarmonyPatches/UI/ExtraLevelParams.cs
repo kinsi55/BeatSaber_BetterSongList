@@ -45,7 +45,7 @@ namespace BetterSongList.HarmonyPatches.UI {
 					return;
 
 				if(hhc == null)
-					hhc = UnityEngine.Object.FindObjectOfType<HoverHintController>();
+					hhc = UnityEngine.Object.FindFirstObjectByType<HoverHintController>();
 
 				// Normally zenjected, not here obviously. I dont think the Controller is ever destroyed so we dont need to explicit null check
 				ReflectionUtil.SetField(hhint, "_hoverHintController", hhc);
@@ -138,7 +138,7 @@ namespace BetterSongList.HarmonyPatches.UI {
 				}
 
 				// Basegame maps have no NJS or JD
-				var basicData = __instance._beatmapLevel.GetDifficultyBeatmapData(beatmapKey.beatmapCharacteristic, beatmapKey.difficulty);
+				var basicData = __instance._beatmapLevel.GetDifficultyBeatmapData(beatmapKey);
 				var njs = basicData?.noteJumpMovementSpeed ?? 0;
 				if(njs == 0)
 					njs = beatmapKey.difficulty.DefaultNoteJumpMovementSpeed();

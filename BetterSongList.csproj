@@ -84,9 +84,6 @@
     <Reference Include="Hive.Versioning">
       <HintPath>$(BeatSaberDir)\Libs\Hive.Versioning.dll</HintPath>
     </Reference>
-    <Reference Include="Interactable">
-      <HintPath>$(BeatSaberDir)\Beat Saber_Data\Managed\Interactable.dll</HintPath>
-    </Reference>
       <Reference Include="MonoMod.Utils">
           <HintPath>$(BeatSaberDir)\Libs\MonoMod.Utils.dll</HintPath>
       </Reference>
